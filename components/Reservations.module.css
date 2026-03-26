@@ -1,0 +1,180 @@
+.reservations {
+  background: linear-gradient(135deg, #1a1612 0%, #2d2420 100%);
+  color: var(--text-light);
+  padding: var(--spacing-2xl) 0;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-lg);
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: var(--spacing-2xl);
+  align-items: start;
+}
+
+.formWrapper {
+  background-color: rgba(255, 255, 255, 0.05);
+  padding: var(--spacing-xl);
+  border-radius: 8px;
+  border: 1px solid rgba(196, 145, 79, 0.2);
+  backdrop-filter: blur(10px);
+}
+
+.formHeader {
+  margin-bottom: var(--spacing-xl);
+}
+
+.formHeader h2 {
+  color: var(--text-light);
+  margin-bottom: var(--spacing-md);
+}
+
+.formHeader p {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 1rem;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.formRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-lg);
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.formGroup label {
+  color: var(--text-light);
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: 0.5px;
+}
+
+.formGroup input,
+.formGroup select {
+  padding: 0.875rem var(--spacing-md);
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(196, 145, 79, 0.3);
+  border-radius: 4px;
+  color: var(--text-light);
+  font-family: inherit;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.formGroup input::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.formGroup input:focus,
+.formGroup select:focus {
+  outline: none;
+  border-color: var(--accent-gold);
+  background-color: rgba(255, 255, 255, 0.12);
+  box-shadow: 0 0 0 3px rgba(196, 145, 79, 0.1);
+}
+
+.formGroup select {
+  cursor: pointer;
+}
+
+.submitBtn {
+  background-color: var(--accent-gold);
+  color: var(--text-primary);
+  padding: 0.95rem var(--spacing-xl);
+  border-radius: 3px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-top: var(--spacing-md);
+  border: 2px solid var(--accent-gold);
+  cursor: pointer;
+  transition: all 0.35s ease;
+}
+
+.submitBtn:hover {
+  background-color: transparent;
+  color: var(--accent-gold);
+  box-shadow: 0 8px 20px rgba(196, 145, 79, 0.25);
+}
+
+.submitBtn:active {
+  transform: scale(0.98);
+}
+
+.submitBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.info {
+  padding: var(--spacing-xl);
+  border: 1px solid rgba(196, 145, 79, 0.2);
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+.info h3 {
+  color: var(--text-light);
+  margin-bottom: var(--spacing-xl);
+  font-size: 1.5rem;
+}
+
+.infoItem {
+  margin-bottom: var(--spacing-lg);
+}
+
+.infoItem:last-child {
+  margin-bottom: 0;
+}
+
+.infoItem h4 {
+  color: var(--accent-gold);
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: var(--spacing-sm);
+}
+
+.infoItem p {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .reservations {
+    padding: var(--spacing-xl) 0;
+  }
+
+  .container {
+    grid-template-columns: 1fr;
+    padding: 0 var(--spacing-md);
+    gap: var(--spacing-lg);
+  }
+
+  .formRow {
+    grid-template-columns: 1fr;
+  }
+
+  .formHeader h2 {
+    font-size: 2rem;
+  }
+
+  .info {
+    padding: var(--spacing-lg);
+  }
+}
