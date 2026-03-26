@@ -25,7 +25,7 @@ export default function About() {
 
         <div className={styles.storySection}>
           <div className={styles.storyImage}>
-            <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-WaOCnHisz5Xby9YisTubygraQR0gtF.png" alt="Fine dining experience" />
+            <img src="https://b.zmtcdn.com/data/menus/567/72567/23f61bf6715093df0e733f08956564f0.jpg" alt="Fine dining experience" />
           </div>
           <div className={styles.storyContent}>
             <h3>Our Legacy</h3>
